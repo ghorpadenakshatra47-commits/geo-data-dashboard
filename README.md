@@ -103,6 +103,20 @@ http://localhost:5174
 Build for Production
 npm run build
 
+# steps to start the Dashboard:- 
+Step 1: Clone the repository
+git clone https://github.com/your-username/geo-data-dashboard.git
+
+cd geo-data-dashboard
+
+Step 2: Install dependencies
+npm install
+
+Step 3: Start the development server
+npm run dev
+
+Step 4: Open in your browser
+http://localhost:5173
 
 Time Spent on Assignment: 7-10 hours
 
