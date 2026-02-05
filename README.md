@@ -4,7 +4,7 @@ A high-performance React application for visualizing geographic project data thr
 
 Project Overview
 
-This dashboard enables users to explore and interact with a large dataset of 5000+ projects. The interface consists of a split-screen layout featuring a virtualized data table and a Leaflet-powered map. The application demonstrates efficient frontend data handling, UI performance optimization, and real-time synchronization between spatial and tabular data.
+This dashboard enables users to explore and interact with a large dataset of 5000+ geo-located projects across major Indian cities and sectors projects. The interface consists of a split-screen layout featuring a virtualized data table and a Leaflet-powered map. The application demonstrates efficient frontend data handling, UI performance optimization, and real-time synchronization between spatial and tabular data.
 
 Tech Stack
 
@@ -43,7 +43,7 @@ This bidirectional interaction ensures both spatial and tabular views always ref
 
 Data Handling
 
-The application consumes paginated mock API data (provided JSON). All filtering and sorting are performed on the client side for responsive user interaction.
+The application uses a locally provided mock dataset (JSON) to simulate paginated API data. All filtering and sorting are performed on the client side for fast and responsive interaction.
 
 The map uses the latitude and longitude values directly from the dataset, ensuring the project remains fully frontend-based and aligned with assignment constraints.
 
@@ -51,7 +51,7 @@ Performance Optimization
 
 Handling large datasets efficiently was a key focus:
 
-List Virtualization using react-window ensures only visible rows render, allowing smooth performance with 5000+ entries.
+List Virtualization using react-window ensures only visible rows render, allowing smooth performance with 5000+ Projects entries.
 
 Memoization (useMemo) prevents unnecessary recalculations during filtering and sorting.
 
