@@ -116,7 +116,7 @@ Step 3: Start the development server
 npm run dev
 
 Step 4: Open in your browser
-http://localhost:5173
+http://localhost:5174
 
 Time Spent on Assignment: 7-10 hours
 
